@@ -1,0 +1,17 @@
+{
+  "name": "voicedesk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "VoiceDesk – Plug-and-Play Voice AI Receptionist (web widget + Express + SQLite).",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "chrono-node": "^2.8.2",
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7"
+  }
+}

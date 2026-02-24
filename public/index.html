@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VoiceDesk Demo</title>
+    <link rel="stylesheet" href="/widget.css" />
+  </head>
+  <body>
+    <main class="page">
+      <h1 class="title">VoiceDesk – Demo Page</h1>
+      <p class="subtitle">
+        Click the widget button (bottom-right) to talk. Works best in Chrome/Edge.
+      </p>
+      <div class="card">
+        <h2>Try saying:</h2>
+        <ul>
+          <li>“I want to book an appointment tomorrow at 5 pm.”</li>
+          <li>“Is tomorrow at 5 available?”</li>
+          <li>“I have urgent chest pain.”</li>
+          <li>“Switch to Hindi.”</li>
+          <li>“Leave a message: My name is Alex and my number is 555-123-4567.”</li>
+        </ul>
+      </div>
+    </main>
+
+    <script src="/widget.js"></script>
+    <script>
+      window.VoiceDeskWidget.mount({
+        position: "bottom-right",
+        brand: "VoiceDesk",
+        apiBase: "",
+      });
+    </script>
+  </body>
+</html>
+
